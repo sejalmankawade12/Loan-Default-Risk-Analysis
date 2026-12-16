@@ -2,7 +2,7 @@
 
 An end-to-end BFSI Credit Risk & Portfolio Analytics case study analyzing **2,260,668 LendingClub loans ($34.00B funded capital)** using **PostgreSQL 16**, **Python**, and **Tableau Public**.
 
-🔗 **Interactive Tableau Public Workbook:** [View Live 4-Dashboard Suite on Tableau Public](YOUR_TABLEAU_PUBLIC_URL_HERE)
+🔗 **Interactive Tableau Public Workbook:** [View Live 4-Dashboard Suite on Tableau Public](https://public.tableau.com/app/profile/sejal.mankawade/viz/LoanDefaultRiskCreditPortfolioAnalysis/ExecutiveOverview)
 
 ---
 
