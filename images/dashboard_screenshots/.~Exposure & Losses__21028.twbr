@@ -1,0 +1,3631 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='a983de567c41382af4dce5db25d36358e40fab74da2d12728fb2b0aad2d272f2' _.fcp.WorkbookFingerprinting.true...creator-author-id='a983de567c41382af4dce5db25d36358e40fab74da2d12728fb2b0aad2d272f2' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='0b4abdc0d9f0895fa01a319339bb409ec66fa50c641d509d84eb84b60871d6d5' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='0b4abdc0d9f0895fa01a319339bb409ec66fa50c641d509d84eb84b60871d6d5' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <repository-location id='LoanDefaultRiskCreditPortfolioAnalysis' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='01_portfolio_overview' inline='true' name='federated.0bqbi691yeyk8d17xu4eh13q13ud' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='01_portfolio_overview' name='textscan.0xovc32044jxvj1gydil419w2go3'>
+            <connection class='textscan' directory='/Users/sejal/Loan-Default-Risk-Analysis/tableau/data_extracts' filename='01_portfolio_overview.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0xovc32044jxvj1gydil419w2go3' name='01_portfolio_overview.csv' table='[01_portfolio_overview#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='portfolio_segment' ordinal='0' />
+            <column datatype='string' name='loan_status' ordinal='1' />
+            <column datatype='integer' name='issue_year' ordinal='2' />
+            <column datatype='integer' name='issue_month' ordinal='3' />
+            <column datatype='string' name='grade' ordinal='4' />
+            <column datatype='string' name='purpose' ordinal='5' />
+            <column datatype='integer' name='term' ordinal='6' />
+            <column datatype='integer' name='loan_count' ordinal='7' />
+            <column datatype='real' name='total_funded_amnt' ordinal='8' />
+            <column datatype='real' name='total_out_prncp' ordinal='9' />
+            <column datatype='real' name='total_pymnt_received' ordinal='10' />
+            <column datatype='real' name='weighted_avg_int_rate' ordinal='11' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>portfolio_segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[portfolio_segment]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>portfolio_segment</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[loan_status]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>loan_status</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[issue_year]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>issue_year</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[issue_month]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>issue_month</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[grade]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>grade</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>purpose</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[purpose]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>purpose</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>term</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[term]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>term</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[loan_count]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>loan_count</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_funded_amnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_funded_amnt]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>total_funded_amnt</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_out_prncp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_out_prncp]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>total_out_prncp</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_pymnt_received</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_pymnt_received]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>total_pymnt_received</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weighted_avg_int_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weighted_avg_int_rate]</local-name>
+            <parent-name>[01_portfolio_overview.csv]</parent-name>
+            <remote-alias>weighted_avg_int_rate</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='01_portfolio_overview.csv' datatype='table' name='[__tableau_internal_object_id__].[01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929]' role='measure' type='quantitative' />
+      <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+      <column caption='Issue Month' datatype='integer' name='[issue_month]' role='dimension' type='quantitative' />
+      <column caption='Issue Year' datatype='integer' name='[issue_year]' role='dimension' type='quantitative' />
+      <column caption='Loan Count' datatype='integer' name='[loan_count]' role='measure' type='quantitative' />
+      <column caption='Loan Status' datatype='string' name='[loan_status]' role='dimension' type='nominal' />
+      <column caption='Portfolio Segment' datatype='string' name='[portfolio_segment]' role='dimension' type='nominal' />
+      <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+      <column caption='Term' datatype='integer' name='[term]' role='measure' type='quantitative' />
+      <column caption='Total Funded Amnt' datatype='real' name='[total_funded_amnt]' role='measure' type='quantitative' />
+      <column caption='Total Out Prncp' datatype='real' name='[total_out_prncp]' role='measure' type='quantitative' />
+      <column caption='Total Pymnt Received' datatype='real' name='[total_pymnt_received]' role='measure' type='quantitative' />
+      <column caption='Weighted Avg Int Rate' datatype='real' name='[weighted_avg_int_rate]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/jj/1fp60rtn35g1z319tfv84jcr0000gn/T/tableau-temp/#TableauTemp_0fpzvyp1orrxkg1ejxb181azbqff.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/15/2026 12:47:36 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>portfolio_segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[portfolio_segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>portfolio_segment</remote-alias>
+              <ordinal>0</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[loan_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_status</remote-alias>
+              <ordinal>1</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>issue_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[issue_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>issue_year</remote-alias>
+              <ordinal>2</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>issue_month</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[issue_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>issue_month</remote-alias>
+              <ordinal>3</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grade</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[grade]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grade</remote-alias>
+              <ordinal>4</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>purpose</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[purpose]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>purpose</remote-alias>
+              <ordinal>5</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>term</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[term]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>term</remote-alias>
+              <ordinal>6</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loan_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[loan_count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loan_count</remote-alias>
+              <ordinal>7</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>656</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_funded_amnt</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_funded_amnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_funded_amnt</remote-alias>
+              <ordinal>8</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7426</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_out_prncp</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_out_prncp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_out_prncp</remote-alias>
+              <ordinal>9</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18109</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_pymnt_received</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_pymnt_received]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_pymnt_received</remote-alias>
+              <ordinal>10</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>36933</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>weighted_avg_int_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[weighted_avg_int_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>weighted_avg_int_rate</remote-alias>
+              <ordinal>11</ordinal>
+              <family>01_portfolio_overview.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8208</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='01_portfolio_overview.csv' id='01_portfolio_overview.csv_D1E3DC04E7CF45FE86C43E0B9780C929'>
+            <properties context=''>
+              <relation connection='textscan.0xovc32044jxvj1gydil419w2go3' name='01_portfolio_overview.csv' table='[01_portfolio_overview#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='portfolio_segment' ordinal='0' />
+                  <column datatype='string' name='loan_status' ordinal='1' />
+                  <column datatype='integer' name='issue_year' ordinal='2' />
+                  <column datatype='integer' name='issue_month' ordinal='3' />
+                  <column datatype='string' name='grade' ordinal='4' />
+                  <column datatype='string' name='purpose' ordinal='5' />
+                  <column datatype='integer' name='term' ordinal='6' />
+                  <column datatype='integer' name='loan_count' ordinal='7' />
+                  <column datatype='real' name='total_funded_amnt' ordinal='8' />
+                  <column datatype='real' name='total_out_prncp' ordinal='9' />
+                  <column datatype='real' name='total_pymnt_received' ordinal='10' />
+                  <column datatype='real' name='weighted_avg_int_rate' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='03_state_risk_map' inline='true' name='federated.0f5ffsw16z4oss17rgoj50oznj6j' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='03_state_risk_map' name='textscan.18630ek124elki124y3vr16l82v8'>
+            <connection class='textscan' directory='/Users/sejal/Loan-Default-Risk-Analysis/tableau/data_extracts' filename='03_state_risk_map.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.18630ek124elki124y3vr16l82v8' name='03_state_risk_map.csv' table='[03_state_risk_map#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='addr_state' ordinal='0' />
+            <column datatype='string' name='grade' ordinal='1' />
+            <column datatype='integer' name='resolved_loans' ordinal='2' />
+            <column datatype='integer' name='defaulted_loans' ordinal='3' />
+            <column datatype='real' name='funded_amnt' ordinal='4' />
+            <column datatype='real' name='principal_loss' ordinal='5' />
+            <column datatype='real' name='net_profit_loss' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>addr_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[addr_state]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>addr_state</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[grade]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>grade</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>resolved_loans</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[resolved_loans]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>resolved_loans</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>defaulted_loans</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[defaulted_loans]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>defaulted_loans</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>funded_amnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[funded_amnt]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>funded_amnt</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>principal_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[principal_loss]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>principal_loss</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_profit_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_profit_loss]</local-name>
+            <parent-name>[03_state_risk_map.csv]</parent-name>
+            <remote-alias>net_profit_loss</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='03_state_risk_map.csv' datatype='table' name='[__tableau_internal_object_id__].[03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0]' role='measure' type='quantitative' />
+      <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+      <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+      <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+      <column caption='Net Profit Loss' datatype='real' name='[net_profit_loss]' role='measure' type='quantitative' />
+      <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+      <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/jj/1fp60rtn35g1z319tfv84jcr0000gn/T/tableau-temp/#TableauTemp_0mt4lf207hz8c617uasoa1s56d2f.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/15/2026 12:48:25 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>addr_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[addr_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>addr_state</remote-alias>
+              <ordinal>0</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grade</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[grade]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grade</remote-alias>
+              <ordinal>1</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>resolved_loans</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[resolved_loans]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>resolved_loans</remote-alias>
+              <ordinal>2</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>335</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>defaulted_loans</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[defaulted_loans]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>defaulted_loans</remote-alias>
+              <ordinal>3</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>293</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>funded_amnt</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[funded_amnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>funded_amnt</remote-alias>
+              <ordinal>4</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>353</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>principal_loss</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[principal_loss]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>principal_loss</remote-alias>
+              <ordinal>5</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>352</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_profit_loss</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_profit_loss]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_profit_loss</remote-alias>
+              <ordinal>6</ordinal>
+              <family>03_state_risk_map.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>353</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+        <semantic-value key='[State].[Name]' value='%null%' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='03_state_risk_map.csv' id='03_state_risk_map.csv_E0B79CBE9F3B48EF82E235755C8D32C0'>
+            <properties context=''>
+              <relation connection='textscan.18630ek124elki124y3vr16l82v8' name='03_state_risk_map.csv' table='[03_state_risk_map#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='addr_state' ordinal='0' />
+                  <column datatype='string' name='grade' ordinal='1' />
+                  <column datatype='integer' name='resolved_loans' ordinal='2' />
+                  <column datatype='integer' name='defaulted_loans' ordinal='3' />
+                  <column datatype='real' name='funded_amnt' ordinal='4' />
+                  <column datatype='real' name='principal_loss' ordinal='5' />
+                  <column datatype='real' name='net_profit_loss' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='02_resolved_risk_cube' inline='true' name='federated.0mai8de03lihim1g3y04r0tohbhw' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='02_resolved_risk_cube' name='textscan.1rli4zr1u282au102eqho0rvwa2b'>
+            <connection class='textscan' directory='/Users/sejal/Loan-Default-Risk-Analysis/tableau/data_extracts' filename='02_resolved_risk_cube.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1rli4zr1u282au102eqho0rvwa2b' name='02_resolved_risk_cube.csv' table='[02_resolved_risk_cube#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='issue_year' ordinal='0' />
+            <column datatype='string' name='grade' ordinal='1' />
+            <column datatype='string' name='sub_grade' ordinal='2' />
+            <column datatype='integer' name='term' ordinal='3' />
+            <column datatype='string' name='purpose' ordinal='4' />
+            <column datatype='string' name='income_tier' ordinal='5' />
+            <column datatype='string' name='dti_bucket' ordinal='6' />
+            <column datatype='string' name='emp_length' ordinal='7' />
+            <column datatype='string' name='home_ownership' ordinal='8' />
+            <column datatype='string' name='verification_status' ordinal='9' />
+            <column datatype='string' name='application_type' ordinal='10' />
+            <column datatype='integer' name='resolved_loans' ordinal='11' />
+            <column datatype='integer' name='fully_paid_loans' ordinal='12' />
+            <column datatype='integer' name='defaulted_loans' ordinal='13' />
+            <column datatype='real' name='funded_amnt' ordinal='14' />
+            <column datatype='real' name='weighted_int_rate_num' ordinal='15' />
+            <column datatype='real' name='weighted_dti_num' ordinal='16' />
+            <column datatype='real' name='weighted_fico_num' ordinal='17' />
+            <column datatype='real' name='total_pymnt' ordinal='18' />
+            <column datatype='real' name='total_rec_prncp' ordinal='19' />
+            <column datatype='real' name='total_rec_int' ordinal='20' />
+            <column datatype='real' name='net_recovery' ordinal='21' />
+            <column datatype='real' name='principal_loss' ordinal='22' />
+            <column datatype='real' name='net_profit_loss' ordinal='23' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[issue_year]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>issue_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[grade]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>grade</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sub_grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sub_grade]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>sub_grade</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>term</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[term]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>term</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>purpose</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[purpose]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>purpose</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_tier</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[income_tier]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>income_tier</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dti_bucket</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[dti_bucket]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>dti_bucket</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>emp_length</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[emp_length]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>emp_length</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>home_ownership</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[home_ownership]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>home_ownership</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>verification_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[verification_status]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>verification_status</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>application_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[application_type]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>application_type</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>resolved_loans</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[resolved_loans]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>resolved_loans</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fully_paid_loans</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fully_paid_loans]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>fully_paid_loans</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>defaulted_loans</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[defaulted_loans]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>defaulted_loans</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>funded_amnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[funded_amnt]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>funded_amnt</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weighted_int_rate_num</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weighted_int_rate_num]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>weighted_int_rate_num</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weighted_dti_num</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weighted_dti_num]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>weighted_dti_num</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weighted_fico_num</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weighted_fico_num]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>weighted_fico_num</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_pymnt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_pymnt]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>total_pymnt</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_rec_prncp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_rec_prncp]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>total_rec_prncp</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_rec_int</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_rec_int]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>total_rec_int</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_recovery</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_recovery]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>net_recovery</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>principal_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[principal_loss]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>principal_loss</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_profit_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_profit_loss]</local-name>
+            <parent-name>[02_resolved_risk_cube.csv]</parent-name>
+            <remote-alias>net_profit_loss</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+      </column>
+      <column caption='Weighted Avg Interest Rate' datatype='real' default-format='p0.00%' name='[Calculation_1445042075959297]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([weighted_int_rate_num]) / SUM([funded_amnt]) / 100' />
+      </column>
+      <column caption='Net Yield on Funded (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042076274690]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([net_profit_loss]) / SUM([funded_amnt])' />
+      </column>
+      <column caption='Loss Given Default (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042076450819]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([principal_loss]) / SUM([funded_amnt])' />
+      </column>
+      <column caption='Weighted Avg DTI' datatype='real' default-format='p0.00%' name='[Calculation_1445042076602372]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([weighted_dti_num]) / SUM([funded_amnt])' />
+      </column>
+      <column caption='Repaid Principal Share' datatype='real' name='[Calculation_1445042332557317]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_rec_prncp]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+      </column>
+      <column caption='Net Recovery Share' datatype='real' name='[Calculation_1445042332647430]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([net_recovery]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+      </column>
+      <column caption='Principal Loss Share' datatype='real' name='[Calculation_1445042332737543]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([principal_loss]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+      </column>
+      <column caption='02_resolved_risk_cube.csv' datatype='table' name='[__tableau_internal_object_id__].[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]' role='measure' type='quantitative' />
+      <column caption='Application Type' datatype='string' name='[application_type]' role='dimension' type='nominal' />
+      <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+      <column caption='Dti Bucket' datatype='string' name='[dti_bucket]' role='dimension' type='nominal' />
+      <column caption='Emp Length' datatype='string' name='[emp_length]' role='dimension' type='nominal' />
+      <column caption='Fully Paid Loans' datatype='integer' name='[fully_paid_loans]' role='measure' type='quantitative' />
+      <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+      <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+      <column caption='Home Ownership' datatype='string' name='[home_ownership]' role='dimension' type='nominal' />
+      <column caption='Income Tier' datatype='string' name='[income_tier]' role='dimension' type='nominal' />
+      <column caption='Issue Year' datatype='integer' name='[issue_year]' role='dimension' type='quantitative' />
+      <column caption='Net Profit Loss' datatype='real' name='[net_profit_loss]' role='measure' type='quantitative' />
+      <column caption='Net Recovery' datatype='real' name='[net_recovery]' role='measure' type='quantitative' />
+      <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+      <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+      <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+      <column caption='Sub Grade' datatype='string' name='[sub_grade]' role='dimension' type='nominal' />
+      <column caption='Term' datatype='integer' name='[term]' role='measure' type='quantitative' />
+      <column caption='Total Pymnt' datatype='real' name='[total_pymnt]' role='measure' type='quantitative' />
+      <column caption='Total Rec Int' datatype='real' name='[total_rec_int]' role='measure' type='quantitative' />
+      <column caption='Total Rec Prncp' datatype='real' name='[total_rec_prncp]' role='measure' type='quantitative' />
+      <column caption='Verification Status' datatype='string' name='[verification_status]' role='dimension' type='nominal' />
+      <column caption='Weighted Dti Num' datatype='real' name='[weighted_dti_num]' role='dimension' type='ordinal' />
+      <column caption='Weighted Fico Num' datatype='real' name='[weighted_fico_num]' role='dimension' type='ordinal' />
+      <column caption='Weighted Int Rate Num' datatype='real' name='[weighted_int_rate_num]' role='dimension' type='ordinal' />
+      <column-instance column='[net_recovery]' derivation='Sum' name='[sum:net_recovery:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[principal_loss]' derivation='Sum' name='[sum:principal_loss:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[total_rec_prncp]' derivation='Sum' name='[sum:total_rec_prncp:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1445042075959297]' derivation='User' name='[usr:Calculation_1445042075959297:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1445042332557317]' derivation='User' name='[usr:Calculation_1445042332557317:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1445042332647430]' derivation='User' name='[usr:Calculation_1445042332647430:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1445042332737543]' derivation='User' name='[usr:Calculation_1445042332737543:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/jj/1fp60rtn35g1z319tfv84jcr0000gn/T/tableau-temp/#TableauTemp_0dthh9e0j9yarz12921ac0itdxpl.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/15/2026 12:48:59 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>issue_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[issue_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>issue_year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grade</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[grade]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grade</remote-alias>
+              <ordinal>1</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sub_grade</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sub_grade]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sub_grade</remote-alias>
+              <ordinal>2</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>35</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>term</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[term]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>term</remote-alias>
+              <ordinal>3</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>purpose</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[purpose]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>purpose</remote-alias>
+              <ordinal>4</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>income_tier</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[income_tier]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>income_tier</remote-alias>
+              <ordinal>5</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dti_bucket</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[dti_bucket]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dti_bucket</remote-alias>
+              <ordinal>6</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>emp_length</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[emp_length]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>emp_length</remote-alias>
+              <ordinal>7</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>home_ownership</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[home_ownership]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>home_ownership</remote-alias>
+              <ordinal>8</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>verification_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[verification_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>verification_status</remote-alias>
+              <ordinal>9</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>application_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[application_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>application_type</remote-alias>
+              <ordinal>10</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>resolved_loans</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[resolved_loans]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>resolved_loans</remote-alias>
+              <ordinal>11</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>159</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fully_paid_loans</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[fully_paid_loans]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fully_paid_loans</remote-alias>
+              <ordinal>12</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>145</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>defaulted_loans</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[defaulted_loans]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>defaulted_loans</remote-alias>
+              <ordinal>13</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>funded_amnt</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[funded_amnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>funded_amnt</remote-alias>
+              <ordinal>14</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14877</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>weighted_int_rate_num</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[weighted_int_rate_num]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>weighted_int_rate_num</remote-alias>
+              <ordinal>15</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>95038</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>weighted_dti_num</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[weighted_dti_num]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>weighted_dti_num</remote-alias>
+              <ordinal>16</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>184463</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>weighted_fico_num</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[weighted_fico_num]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>weighted_fico_num</remote-alias>
+              <ordinal>17</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>49729</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_pymnt</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_pymnt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_pymnt</remote-alias>
+              <ordinal>18</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>522653</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_rec_prncp</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_rec_prncp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_rec_prncp</remote-alias>
+              <ordinal>19</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>44205</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_rec_int</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_rec_int]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_rec_int</remote-alias>
+              <ordinal>20</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>489859</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_recovery</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_recovery]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_recovery</remote-alias>
+              <ordinal>21</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>160057</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>principal_loss</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[principal_loss]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>principal_loss</remote-alias>
+              <ordinal>22</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>295840</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_profit_loss</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_profit_loss]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_profit_loss</remote-alias>
+              <ordinal>23</ordinal>
+              <family>02_resolved_risk_cube.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>501092</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:total_rec_prncp:qk]&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332647430:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:net_recovery:qk]&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332557317:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042075959297:qk]&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332737543:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='02_resolved_risk_cube.csv' id='02_resolved_risk_cube.csv_66CDCE9BA85446AB95D19F8F38165055'>
+            <properties context=''>
+              <relation connection='textscan.1rli4zr1u282au102eqho0rvwa2b' name='02_resolved_risk_cube.csv' table='[02_resolved_risk_cube#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='issue_year' ordinal='0' />
+                  <column datatype='string' name='grade' ordinal='1' />
+                  <column datatype='string' name='sub_grade' ordinal='2' />
+                  <column datatype='integer' name='term' ordinal='3' />
+                  <column datatype='string' name='purpose' ordinal='4' />
+                  <column datatype='string' name='income_tier' ordinal='5' />
+                  <column datatype='string' name='dti_bucket' ordinal='6' />
+                  <column datatype='string' name='emp_length' ordinal='7' />
+                  <column datatype='string' name='home_ownership' ordinal='8' />
+                  <column datatype='string' name='verification_status' ordinal='9' />
+                  <column datatype='string' name='application_type' ordinal='10' />
+                  <column datatype='integer' name='resolved_loans' ordinal='11' />
+                  <column datatype='integer' name='fully_paid_loans' ordinal='12' />
+                  <column datatype='integer' name='defaulted_loans' ordinal='13' />
+                  <column datatype='real' name='funded_amnt' ordinal='14' />
+                  <column datatype='real' name='weighted_int_rate_num' ordinal='15' />
+                  <column datatype='real' name='weighted_dti_num' ordinal='16' />
+                  <column datatype='real' name='weighted_fico_num' ordinal='17' />
+                  <column datatype='real' name='total_pymnt' ordinal='18' />
+                  <column datatype='real' name='total_rec_prncp' ordinal='19' />
+                  <column datatype='real' name='total_rec_int' ordinal='20' />
+                  <column datatype='real' name='net_recovery' ordinal='21' />
+                  <column datatype='real' name='principal_loss' ordinal='22' />
+                  <column datatype='real' name='net_profit_loss' ordinal='23' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>1.1 KPI Banner</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_portfolio_overview' name='federated.0bqbi691yeyk8d17xu4eh13q13ud' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bqbi691yeyk8d17xu4eh13q13ud'>
+            <column caption='Loan Count' datatype='integer' name='[loan_count]' role='measure' type='quantitative' />
+            <column-instance column='[loan_count]' derivation='Sum' name='[sum:loan_count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_funded_amnt]' derivation='Sum' name='[sum:total_funded_amnt:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_out_prncp]' derivation='Sum' name='[sum:total_out_prncp:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Funded Amnt' datatype='real' name='[total_funded_amnt]' role='measure' type='quantitative' />
+            <column caption='Total Out Prncp' datatype='real' name='[total_out_prncp]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:total_funded_amnt:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:total_out_prncp:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='20'>&lt;</run>
+                <run bold='true' fontsize='20'>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[Multiple Values]</run>
+                <run bold='true' fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{59908684-8EB5-4DA8-9EB8-41CA69E1BF3C}' />
+    </worksheet>
+    <worksheet name='Sheet 10'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>2.5 Vintage Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Issue Year' datatype='integer' name='[issue_year]' role='dimension' type='quantitative' />
+            <column-instance column='[issue_year]' derivation='None' name='[none:issue_year:qk]' pivot='key' type='quantitative' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:issue_year:qk]</cols>
+        <annotations>
+          <annotation class='point' id='1' mark-position='1' pullback='0' text-width='180'>
+            <formatted-text>
+              <run fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>2018 dip reflects right-censoring (unmatured active loans)</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class='axis'>
+                <x-coord axis-value='2018.0434782608695'>
+                  <node-reference>
+                    <axis>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:issue_year:qk]</axis>
+                  </node-reference>
+                </x-coord>
+                <y-coord axis-value='0.15587264994191327'>
+                  <node-reference>
+                    <axis>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</axis>
+                  </node-reference>
+                </y-coord>
+                <page-reference />
+              </visual-coordinate>
+            </point>
+            <body x='130' y='-20' />
+          </annotation>
+        </annotations>
+      </table>
+      <simple-id uuid='{5FA8C170-1135-4206-8C71-8EA20E6EF312}' />
+    </worksheet>
+    <worksheet name='Sheet 11'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>3.1 Sub-Grade Pricing</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Weighted Avg Interest Rate' datatype='real' default-format='p0.00%' name='[Calculation_1445042075959297]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([weighted_int_rate_num]) / SUM([funded_amnt]) / 100' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[sub_grade]' derivation='None' name='[none:sub_grade:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column caption='Sub Grade' datatype='string' name='[sub_grade]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1445042075959297]' derivation='User' name='[usr:Calculation_1445042075959297:qk]' pivot='key' type='quantitative' />
+            <column caption='Weighted Int Rate Num' datatype='real' name='[weighted_int_rate_num]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042075959297:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042075959297:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk] + [federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042075959297:qk])</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:sub_grade:nk]</cols>
+      </table>
+      <simple-id uuid='{A0910CAC-F64F-4F91-A7D5-524FA3E98B3E}' />
+    </worksheet>
+    <worksheet name='Sheet 12'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>3.2 Net Yield by Grade</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Net Yield on Funded (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042076274690]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([net_profit_loss]) / SUM([funded_amnt])' />
+            </column>
+            <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+            <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+            <column caption='Net Profit Loss' datatype='real' name='[net_profit_loss]' role='measure' type='quantitative' />
+            <column-instance column='[grade]' derivation='None' name='[none:grade:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1445042076274690]' derivation='User' name='[usr:Calculation_1445042076274690:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]' num-steps='2' palette='red_blue_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:grade:nk]</cols>
+      </table>
+      <simple-id uuid='{7B5573BF-6FE1-4952-939D-6D112B938C1F}' />
+    </worksheet>
+    <worksheet name='Sheet 13'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>3.3 Grade x DTI Heatmap</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Dti Bucket' datatype='string' name='[dti_bucket]' role='dimension' type='nominal' />
+            <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+            <column-instance column='[dti_bucket]' derivation='None' name='[none:dti_bucket:nk]' pivot='key' type='nominal' />
+            <column-instance column='[grade]' derivation='None' name='[none:grade:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Elevated (20-30\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;High (&gt;30\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Low (&lt;10\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Moderate (10-20\%)&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' />
+              <text column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:grade:nk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]</cols>
+      </table>
+      <simple-id uuid='{FA908339-1CD5-438B-B16B-6CD1BD28C292}' />
+    </worksheet>
+    <worksheet name='Sheet 14'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Loan Purpose Quadrant Scatter Plot</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[purpose]' derivation='None' name='[none:purpose:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[funded_amnt]' derivation='Sum' name='[sum:funded_amnt:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[principal_loss]' derivation='Sum' name='[sum:principal_loss:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:funded_amnt:qk]' />
+              <lod column='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:purpose:nk]' />
+            </encodings>
+            <reference-line axis-column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-table' value-column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' z-order='1' />
+            <reference-line axis-column='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]' enable-instant-analytics='true' formula='average' id='refline1' label-type='automatic' probability='95' scope='per-table' value-column='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]' z-order='2' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='619' />
+                <format attr='maxwidth' value='619' />
+                <format attr='minheight' value='272' />
+                <format attr='maxheight' value='272' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</cols>
+      </table>
+      <simple-id uuid='{1D60BE12-A227-464A-A701-A205EB86BEE5}' />
+    </worksheet>
+    <worksheet name='Sheet 15'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>4.2 State Loss Map</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='03_state_risk_map' name='federated.0f5ffsw16z4oss17rgoj50oznj6j' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0f5ffsw16z4oss17rgoj50oznj6j'>
+            <column caption='Addr State' datatype='string' name='[addr_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Funded Amnt' datatype='real' name='[funded_amnt]' role='measure' type='quantitative' />
+            <column-instance column='[addr_state]' derivation='None' name='[none:addr_state:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column-instance column='[defaulted_loans]' derivation='Sum' name='[sum:defaulted_loans:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[funded_amnt]' derivation='Sum' name='[sum:funded_amnt:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[principal_loss]' derivation='Sum' name='[sum:principal_loss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[Longitude (generated)]' field-type='quantitative' max='35746872.504715107' min='-35757657.599100322' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[Latitude (generated)]' field-type='quantitative' max='19973288.00616226' min='-19941913.185214728' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:principal_loss:qk]' />
+              <lod column='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[none:addr_state:nk]' />
+              <tooltip column='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:defaulted_loans:qk]' />
+              <tooltip column='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:funded_amnt:qk]' />
+              <geometry column='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0f5ffsw16z4oss17rgoj50oznj6j].[Latitude (generated)]</rows>
+        <cols>[federated.0f5ffsw16z4oss17rgoj50oznj6j].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{FC25A8D6-2BB4-46B0-BEE7-009256305A84}' />
+    </worksheet>
+    <worksheet name='Sheet 16'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>4.3 Loss Severity by Grade</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Repaid Principal Share' datatype='real' name='[Calculation_1445042332557317]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_rec_prncp]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+            </column>
+            <column caption='Net Recovery Share' datatype='real' name='[Calculation_1445042332647430]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([net_recovery]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+            </column>
+            <column caption='Principal Loss Share' datatype='real' name='[Calculation_1445042332737543]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([principal_loss]) / (SUM([total_rec_prncp]) + SUM([net_recovery]) + SUM([principal_loss]))' />
+            </column>
+            <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+            <column caption='Net Recovery' datatype='real' name='[net_recovery]' role='measure' type='quantitative' />
+            <column-instance column='[grade]' derivation='None' name='[none:grade:nk]' pivot='key' type='nominal' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column-instance column='[principal_loss]' derivation='Sum' name='[sum:principal_loss:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_rec_prncp]' derivation='Sum' name='[sum:total_rec_prncp:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Rec Prncp' datatype='real' name='[total_rec_prncp]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042332557317]' derivation='User' name='[usr:Calculation_1445042332557317:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1445042332647430]' derivation='User' name='[usr:Calculation_1445042332647430:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1445042332737543]' derivation='User' name='[usr:Calculation_1445042332737543:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332557317:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332647430:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332737543:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:total_rec_prncp:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042332557317:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:grade:nk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{DCA8BB0F-5739-4AD5-9849-AB80646607A8}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>1.1b Resolved KPIs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Net Profit Loss' datatype='real' name='[net_profit_loss]' role='measure' type='quantitative' />
+            <column caption='Principal Loss' datatype='real' name='[principal_loss]' role='measure' type='quantitative' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[net_profit_loss]' derivation='Sum' name='[sum:net_profit_loss:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[principal_loss]' derivation='Sum' name='[sum:principal_loss:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:net_profit_loss:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:principal_loss:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0mai8de03lihim1g3y04r0tohbhw].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='20'>&lt;</run>
+                <run bold='true' fontsize='20'>[federated.0mai8de03lihim1g3y04r0tohbhw].[Multiple Values]</run>
+                <run bold='true' fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{8A20F307-2A9A-484D-993F-BEB6CB64CE10}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>1.2 Portfolio Composition</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_portfolio_overview' name='federated.0bqbi691yeyk8d17xu4eh13q13ud' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bqbi691yeyk8d17xu4eh13q13ud'>
+            <column caption='Loan Count' datatype='integer' name='[loan_count]' role='measure' type='quantitative' />
+            <column-instance column='[portfolio_segment]' derivation='None' name='[none:portfolio_segment:nk]' pivot='key' type='nominal' />
+            <column caption='Portfolio Segment' datatype='string' name='[portfolio_segment]' role='dimension' type='nominal' />
+            <column-instance column='[loan_count]' derivation='Sum' name='[sum:loan_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]</rows>
+        <cols>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]</cols>
+      </table>
+      <simple-id uuid='{C4749D23-19C2-4C7A-BC88-E882A3C27AA8}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>1.3 Annual Origination</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_portfolio_overview' name='federated.0bqbi691yeyk8d17xu4eh13q13ud' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bqbi691yeyk8d17xu4eh13q13ud'>
+            <column caption='Issue Year' datatype='integer' name='[issue_year]' role='dimension' type='quantitative' />
+            <column caption='Loan Count' datatype='integer' name='[loan_count]' role='measure' type='quantitative' />
+            <column-instance column='[issue_year]' derivation='None' name='[none:issue_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[loan_count]' derivation='Sum' name='[sum:loan_count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_funded_amnt]' derivation='Sum' name='[sum:total_funded_amnt:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Funded Amnt' datatype='real' name='[total_funded_amnt]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:total_funded_amnt:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:total_funded_amnt:qk] + [federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk])</rows>
+        <cols>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:issue_year:ok]</cols>
+      </table>
+      <simple-id uuid='{21AE7E48-EA92-4BB0-910D-7325CD2C5817}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>1.4 Loan Status Split</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_portfolio_overview' name='federated.0bqbi691yeyk8d17xu4eh13q13ud' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bqbi691yeyk8d17xu4eh13q13ud'>
+            <column caption='Loan Count' datatype='integer' name='[loan_count]' role='measure' type='quantitative' />
+            <column caption='Loan Status' datatype='string' name='[loan_status]' role='dimension' type='nominal' />
+            <column-instance column='[loan_status]' derivation='None' name='[none:loan_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[portfolio_segment]' derivation='None' name='[none:portfolio_segment:nk]' pivot='key' type='nominal' />
+            <column caption='Portfolio Segment' datatype='string' name='[portfolio_segment]' role='dimension' type='nominal' />
+            <column-instance column='[loan_count]' derivation='Sum' name='[sum:loan_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:loan_status:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]</rows>
+        <cols>[federated.0bqbi691yeyk8d17xu4eh13q13ud].[sum:loan_count:qk]</cols>
+      </table>
+      <simple-id uuid='{75D89630-1689-4CDA-9976-3207BC1A9F42}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>2.1 Default by Grade</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+            <column-instance column='[grade]' derivation='None' name='[none:grade:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:grade:nk]</cols>
+      </table>
+      <simple-id uuid='{C83FBACA-F38D-43B1-9A75-55953EAC7299}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>2.2 Default by DTI</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Dti Bucket' datatype='string' name='[dti_bucket]' role='dimension' type='nominal' />
+            <column-instance column='[dti_bucket]' derivation='None' name='[none:dti_bucket:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Elevated (20-30\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;High (&gt;30\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Low (&lt;10\%)&quot;' />
+              <groupfilter function='member' level='[none:dti_bucket:nk]' member='&quot;Moderate (10-20\%)&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:dti_bucket:nk]</cols>
+      </table>
+      <simple-id uuid='{C356A839-7881-4C54-A09B-2C671FDB59AC}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Menlo'>2.3 Default by Income</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Income Tier' datatype='string' name='[income_tier]' role='dimension' type='nominal' />
+            <column-instance column='[income_tier]' derivation='None' name='[none:income_tier:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:income_tier:nk]'>
+            <groupfilter function='level-members' level='[none:income_tier:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:income_tier:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:income_tier:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</rows>
+        <cols>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:income_tier:nk]</cols>
+      </table>
+      <simple-id uuid='{B4482805-6B9C-4207-875D-0707CA30196D}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>2.4 Tenure &amp; Home</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='02_resolved_risk_cube' name='federated.0mai8de03lihim1g3y04r0tohbhw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mai8de03lihim1g3y04r0tohbhw'>
+            <column caption='Default Rate (%)' datatype='real' default-format='p0.00%' name='[Calculation_1445042073292800]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([defaulted_loans]) / SUM([resolved_loans])' />
+            </column>
+            <column caption='Defaulted Loans' datatype='integer' name='[defaulted_loans]' role='measure' type='quantitative' />
+            <column caption='Home Ownership' datatype='string' name='[home_ownership]' role='dimension' type='nominal' />
+            <column-instance column='[home_ownership]' derivation='None' name='[none:home_ownership:nk]' pivot='key' type='nominal' />
+            <column caption='Resolved Loans' datatype='integer' name='[resolved_loans]' role='measure' type='quantitative' />
+            <column-instance column='[term]' derivation='Sum' name='[sum:term:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[term]' derivation='Sum' name='[sum:term:qk]' pivot='key' type='quantitative' />
+            <column caption='Term' datatype='integer' name='[term]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1445042073292800]' derivation='User' name='[usr:Calculation_1445042073292800:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0mai8de03lihim1g3y04r0tohbhw].[none:home_ownership:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:home_ownership:nk]' member='&quot;MORTGAGE&quot;' />
+              <groupfilter function='member' level='[none:home_ownership:nk]' member='&quot;OWN&quot;' />
+              <groupfilter function='member' level='[none:home_ownership:nk]' member='&quot;RENT&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0mai8de03lihim1g3y04r0tohbhw].[none:home_ownership:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='height-header' value='19' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:term:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]</rows>
+        <cols>([federated.0mai8de03lihim1g3y04r0tohbhw].[none:home_ownership:nk] / [federated.0mai8de03lihim1g3y04r0tohbhw].[sum:term:ok])</cols>
+      </table>
+      <simple-id uuid='{B02C79D8-82A9-4B26-BD81-A49F417CD0C6}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Default Drivers'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97916' id='7' param='horz' type-v2='layout-flow' w='98828' x='586' y='1042'>
+            <zone h='97916' id='5' type-v2='layout-basic' w='87115' x='586' y='1042'>
+              <zone h='48958' id='3' name='Sheet 6' w='41727' x='586' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='10' name='Sheet 8' w='29575' x='586' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='11' name='Sheet 9' w='28990' x='30161' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='14' name='Sheet 7' w='45388' x='42313' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='15' name='Sheet 10' w='28550' x='59151' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='97916' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='11713' x='87701' y='1042'>
+              <zone h='8464' id='8' name='Sheet 6' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type-v2='color' w='11713' x='87701' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8464' id='12' name='Sheet 9' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:term:qk]' type-v2='color' w='11713' x='87701' y='9506'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1600' minheight='1600' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='22' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone fixed-size='280' h='48958' id='3' is-fixed='true' name='Sheet 6' w='41727' x='586' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8464' id='8' name='Sheet 6' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type-v2='color' w='11713' x='87701' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='14' is-fixed='true' name='Sheet 7' w='45388' x='42313' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='10' is-fixed='true' name='Sheet 8' w='29575' x='586' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='11' is-fixed='true' name='Sheet 9' w='28990' x='30161' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8464' id='12' name='Sheet 9' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:term:qk]' type-v2='color' w='11713' x='87701' y='9506'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='15' is-fixed='true' name='Sheet 10' w='28550' x='59151' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{2AF0255E-A2F0-46EC-BEB5-1357BDAE8517}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Executive Overview'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97916' id='7' param='horz' type-v2='layout-flow' w='20863' x='78551' y='1042'>
+            <zone fixed-size='160' h='97916' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='20863' x='78551' y='1042'>
+              <zone h='8594' id='10' name='Sheet 4' pane-specification-id='1' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' type-v2='color' w='20863' x='78551' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='13802' id='12' name='Sheet 3' pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]' type-v2='color' w='20863' x='78551' y='9636'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='26823' id='16' name='Sheet 5' pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:loan_status:nk]' type-v2='color' w='20863' x='78551' y='23438'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='48958' id='9' name='Sheet 4' w='23865' x='22328' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='48958' id='11' name='Sheet 3' w='21742' x='586' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='48958' id='15' name='Sheet 5' w='32358' x='46193' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='24479' id='17' name='Sheet 1' w='77965' x='586' y='1042'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='24479' id='18' name='Sheet 2' w='77965' x='586' y='25521'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1450' minheight='1450' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='26' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='25' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone fixed-size='180' h='24479' id='17' is-fixed='true' name='Sheet 1' w='77965' x='586' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='180' h='24479' id='18' is-fixed='true' name='Sheet 2' w='77965' x='586' y='25521'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='11' is-fixed='true' name='Sheet 3' w='21742' x='586' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='13802' id='12' name='Sheet 3' pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]' type-v2='color' w='20863' x='78551' y='9636'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='9' is-fixed='true' name='Sheet 4' w='23865' x='22328' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8594' id='10' name='Sheet 4' pane-specification-id='1' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' type-v2='color' w='20863' x='78551' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='15' is-fixed='true' name='Sheet 5' w='32358' x='46193' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='26823' id='16' name='Sheet 5' pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:loan_status:nk]' type-v2='color' w='20863' x='78551' y='23438'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{84936645-941B-47BF-B04A-A013976054A2}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Exposure &amp; Losses'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97916' id='7' param='horz' type-v2='layout-flow' w='98828' x='586' y='1042'>
+            <zone h='97916' id='5' type-v2='layout-basic' w='86822' x='586' y='1042'>
+              <zone h='48958' id='3' name='Sheet 14' w='86822' x='586' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='9' name='Sheet 15' w='43408' x='586' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='11' name='Sheet 16' w='43414' x='43994' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='164' h='97916' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='12006' x='87408' y='1042'>
+              <zone h='21615' id='8' name='Sheet 14' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:funded_amnt:qk]' type-v2='size' w='12006' x='87408' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8464' id='10' name='Sheet 15' pane-specification-id='0' param='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:principal_loss:qk]' type-v2='color' w='12006' x='87408' y='22657'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='11198' id='12' name='Sheet 16' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type-v2='color' w='12006' x='87408' y='31121'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='20' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='19' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone fixed-size='280' h='48958' id='3' is-fixed='true' name='Sheet 14' w='86822' x='586' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='21615' id='8' name='Sheet 14' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:funded_amnt:qk]' type-v2='size' w='12006' x='87408' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='9' is-fixed='true' name='Sheet 15' w='43408' x='586' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8464' id='10' name='Sheet 15' pane-specification-id='0' param='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:principal_loss:qk]' type-v2='color' w='12006' x='87408' y='22657'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='11' is-fixed='true' name='Sheet 16' w='43414' x='43994' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='11198' id='12' name='Sheet 16' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type-v2='color' w='12006' x='87408' y='31121'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{A2CE427C-6D01-478D-B5F7-6599AABCB2A6}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Pricing &amp; Yield'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97916' id='7' param='horz' type-v2='layout-flow' w='98828' x='586' y='1042'>
+            <zone h='97916' id='5' type-v2='layout-basic' w='96485' x='586' y='1042'>
+              <zone h='48958' id='3' name='Sheet 13' w='48724' x='48347' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='11' name='Sheet 11' w='96485' x='586' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='48958' id='13' name='Sheet 12' w='47761' x='586' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='32' h='97916' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='2343' x='97071' y='1042'>
+              <zone h='8464' id='8' name='Sheet 13' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type-v2='color' w='2343' x='97071' y='1042'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8594' id='12' name='Sheet 11' pane-specification-id='1' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type-v2='color' w='2343' x='97071' y='9506'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8464' id='14' name='Sheet 12' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]' type-v2='color' w='2343' x='97071' y='18100'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='22' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='21' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone fixed-size='280' h='48958' id='11' is-fixed='true' name='Sheet 11' w='96485' x='586' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8594' id='12' name='Sheet 11' pane-specification-id='1' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type-v2='color' w='2343' x='97071' y='9506'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='13' is-fixed='true' name='Sheet 12' w='47761' x='586' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8464' id='14' name='Sheet 12' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]' type-v2='color' w='2343' x='97071' y='18100'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='48958' id='3' is-fixed='true' name='Sheet 13' w='48724' x='48347' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8464' id='8' name='Sheet 13' pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type-v2='color' w='2343' x='97071' y='1042'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{42FD7D48-7F55-4077-BDC7-71074E3A81D2}' />
+    </dashboard>
+  </dashboards>
+  <windows show-side-pane='false' source-height='72'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{6D035AA7-7EBE-4E04-8865-6E59A37663D1}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C3CB7B1D-18B3-4794-876B-7C633993F878}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:portfolio_segment:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{60815EBE-C86B-41C3-8C41-7710B86C10B3}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A158C7D8-9DA4-4923-9762-69E24111F528}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0bqbi691yeyk8d17xu4eh13q13ud].[none:loan_status:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8C323C76-5D2D-461C-A11B-C76D3E96E072}' />
+    </window>
+    <window class='dashboard' name='Executive Overview'>
+      <viewpoints>
+        <viewpoint name='Sheet 1' />
+        <viewpoint name='Sheet 2' />
+        <viewpoint name='Sheet 3' />
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 5' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{8FDD7859-F60A-43D8-A353-BC1888C80430}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{55C5F399-CB17-49D7-B249-4F58D7BB2B7B}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1F74168B-90A0-461A-91E1-00F0D226BFF9}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CC852D7F-6A59-479B-8C7B-AC194D5F9495}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:term:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{4917DD4E-979A-4E56-8940-16FBF804B728}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{44A32DD5-0809-49FC-9548-DA09F46333AD}' />
+    </window>
+    <window class='dashboard' name='Default Drivers'>
+      <viewpoints>
+        <viewpoint name='Sheet 10'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 6'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 7'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 8'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 9'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{D066D1EA-8FE9-4728-B273-45AEE30A3E6E}' />
+    </window>
+    <window class='worksheet' name='Sheet 11'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{13DDED2E-B44F-49F6-AB95-388E74E2D1A2}' />
+    </window>
+    <window class='worksheet' name='Sheet 12'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042076274690:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{94292EDA-C945-4057-A7AC-9B0CCC641C88}' />
+    </window>
+    <window class='worksheet' name='Sheet 13'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[usr:Calculation_1445042073292800:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2EE69F8E-A319-4801-85B9-35E325078B4C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Pricing &amp; Yield'>
+      <viewpoints>
+        <viewpoint name='Sheet 11'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 12'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 13'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{97BFCAC2-218B-4DAE-B853-D17860D1E875}' />
+    </window>
+    <window class='worksheet' name='Sheet 14'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[sum:funded_amnt:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C3E1BF28-A99C-435B-985F-99B5B5620DBE}' />
+    </window>
+    <window class='worksheet' name='Sheet 15'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0f5ffsw16z4oss17rgoj50oznj6j].[sum:principal_loss:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3E21163A-1E39-4B24-A246-3FE81F6682D0}' />
+    </window>
+    <window class='worksheet' name='Sheet 16'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mai8de03lihim1g3y04r0tohbhw].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{85AF4BB6-AFF0-4930-A65A-6124D43FBACE}' />
+    </window>
+    <window class='dashboard' name='Exposure &amp; Losses'>
+      <viewpoints>
+        <viewpoint name='Sheet 14'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 15'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 16' />
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{A18072C2-4490-4EFE-80AB-8CA9ABD7E530}' />
+    </window>
+  </windows>
+</workbook>
